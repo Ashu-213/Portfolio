@@ -1,6 +1,6 @@
 # My Portfolio
 
-A personal portfolio website built with modern web technologies to showcase projects, skills, and experience.
+A personal portfolio website built with modern web technologies to showcase project work, skills, and experience.
 
 ## 🚀 Tech Stack
 
